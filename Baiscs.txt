@@ -1,0 +1,303 @@
+TOPICS  
+ 
+
+1) Stakeholders 
+
+2) What is SDLC? 
+
+3) Waterfall vs Agile 
+
+4) Why do we need multiple environments? 
+
+5) How did DevOps solve problems? 
+
+ 
+
+1) Stakeholders 
+
+ 
+
+Stakeholders are any individuals who are involved in (or) affected by the system. 
+
+ 
+
+System: A group of people working together to achieve a common goal. 
+
+ 
+
+Examples: 
+
+ 
+
+1) IT project (E-Commerce website) - Developers, Testers, Leads , Managers , Clients, Business Analyst, Scrum Master, Customers(End Users) etc are the stakeholders. 
+
+2) School - Students, Teachers, Headmaster, Watchman, Workers, Parents etc are the stakeholders. 
+
+3) Bank - Customers, Employees, Bank Manager etc are the stakeholders. 
+
+ 
+
+ 
+
+2) What is SDLC ? 
+
+ 
+
+Software Development Lifecycle (SDLC) : SDLC is a structured process used to develop ,test, deploy and maintain a software. 
+
+ 
+
+Phases :  Planning -> Requirement gathering -> Design -> Develop -> Test -> Deploy -> Maintain  
+
+ 
+
+01 
+REQUIREMENTS 
+Gather and analyze 
+user requirements 
+and defne scope. 
+06 
+02 
+MAINTENANCE 
+DESIGN 
+Monitor, support and 
+update the application 
+Create system 
+regularly. 
+SDLC 
+architecture and 
+detailed design 
+SOFTWARE DEVELOPMENT 
+LIFE CYCLE 
+05 
+03 
+DEPLOYMENT 
+DEVELOPMENT 
+Aplease the application 
+to production 
+Build the application 
+environment. 
+by writing clean, 
+efficient code. 
+TESTING 
+Test the application 
+for bugs, enors and 
+ensure quality 
+04 
+ 
+
+ 
+
+ 
+
+3) Waterfall vs Agile  
+
+ 
+
+Waterfall model: The Waterfall model is an SDLC methodology in which software is developed sequentially; each phase must be completed before the next phase begins. 
+
+ 
+ 
+
+Requirement 
+Gathering and Analysis 
+System Design 
+Implementation 
+Testing 
+Waterfall Model 
+Development 
+Maintenance 
+ 
+
+ 
+
+Drawbacks of the waterfall model: 
+
+ 
+
+Difficult to make changes – once a phase is completed, changing requirements is difficult. 
+
+Late bug detection – testing is done after complete development; bugs are identified late. 
+
+No continuous feedback – customers cannot review the software during the development. 
+
+ 
+
+ 
+
+ 
+
+Agile model:  
+
+ 
+
+Agile is an SDLC approach in which software is developed incrementally and iteratively in small intervals, with continuous feedback and adaptation to changing requirements. 
+
+ 
+
+TEST 
+DEVELOP 
+DEPLOY 
+Agile 
+Model 
+DESIGN 
+REVIEW 
+PLAN 
+LAUNCH 
+ 
+
+ 
+
+Drawbacks of Agile methodology: 
+
+ 
+
+Manual deployment – Can lead to human errors. 
+
+Delayed feedback –  
+
+Late feedback after code change due to manual testing; the customer gives feedback at the end of the sprint, and it is difficult for larger releases due to more handovers.  
+
+Late issue resolution – due to more handovers  
+
+Manual testing – Takes more time and effort. 
+
+ 
+
+ 
+
+4) Why do we need multiple environments? 
+
+ 
+
+We need multiple environments to test the application and identify bugs before releasing it, which reduces the risk of affecting real customers in production. 
+
+ 
+
+DEV = Build 
+
+TEST = Verify 
+
+STAGING = Validate before release 
+
+PROD = Real customers 
+
+ 
+
+ 
+
+5) What is DevOps and how does DevOps solve Agile problems? 
+
+ 
+
+DevOps : DevOps is a set of practices that automates continuous building, testing, deployment and monitoring of software while improving collaboration between Development and Operations teams. 
+
+ 
+
+CODE 
+DEPLOY 
+PLAN 
+OPERATE 
+DEV 
+OPS 
+RELEASE 
+BUILD 
+TEST 
+MONITOR 
+ 
+
+ 
+
+How does DevOps solve Agile problems? 
+
+ 
+
+1) Manual deployment → Automated deployment 
+
+Without DevOps: 
+
+Ops team manually deploys the application. 
+
+They configure servers and copy application files. 
+
+Manual steps can cause human errors. 
+
+With DevOps: 
+
+Developers push code to Git. 
+
+Jenkins automatically triggers the CI/CD pipeline. 
+
+The application is built, tested and deployed automatically. 
+
+Tools: Git, Jenkins, Docker, Kubernetes. 
+
+ 
+
+2) Delayed feedback → Continuous feedback 
+
+Without DevOps: 
+
+Testing happens manually after code changes. 
+
+Customers may provide feedback only at the end of a sprint. 
+
+Issues may be discovered after deployment. 
+
+Multiple handovers can delay communication. 
+
+With DevOps: 
+
+Automated tests provide quick feedback after code changes. 
+
+Monitoring tools continuously track application health. 
+
+Alerts notify teams about production issues. 
+
+Dev and Ops collaborate to share information. 
+
+Tools: Jenkins, Prometheus, Grafana, AWS CloudWatch. 
+
+ 
+
+3) Late issue resolution → Collaboration and monitoring 
+
+Without DevOps: 
+
+Ops investigates the infrastructure. 
+
+If it isn't an infrastructure issue, it is transferred to Developers. 
+
+Multiple handovers delay investigation and resolution. 
+
+With DevOps: 
+
+Dev and Ops share responsibility for application delivery and reliability. 
+
+Both teams can access monitoring data and logs. 
+
+Issues can be identified, investigated and resolved faster. 
+
+Tools: Prometheus, Grafana, ELK Stack. 
+
+ 
+
+4. Manual testing → Automated testing 
+
+Without DevOps: 
+
+Testers manually execute test cases. 
+
+Testing takes more time and effort. 
+
+Some bugs may be missed. 
+
+With DevOps: 
+
+Automated tests run whenever developers push code. 
+
+Bugs are detected earlier. 
+
+Developers receive test results quickly. 
+
+Tools: JUnit, Selenium, Jenkins, SonarQube. 
