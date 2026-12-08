@@ -1,1 +1,354 @@
+TOPICS  
 
+ 
+
+1) Important Terms and Definitions 
+
+2) Why Cloud Migration? 
+
+3) What is a computer? 
+
+4) What is an Operating System? 
+
+5) Linux Architecture and Distros 
+
+6) Firewall 
+
+7) Client-Server Architecture  
+
+8) SSH keys 
+
+ 
+
+1) Important Terms and Definitions: 
+
+ 
+
+IT infrastructure: IT Infrastructure is the combination of resources such as servers, operating systems (OS), network connections, and storage devices (SSD, HDD, backup systems) required to run and manage applications. 
+
+ 
+
+IT infra –  Servers + Operating Systems + Network connections + Storage devices 
+
+ 
+
+Datacenter: A datacenter is a physical facility/building where IT infrastructure is housed, operated and maintained. 
+
+ 
+
+On-premises: If a company has its own datacenter and manages its IT infrastructure, it is called On-prem. 
+
+ 
+
+Cloud: Cloud is IT infrastructure available over the internet and can be used on a rental basis by cloud providers such as AWS, Azure, GCP, etc. 
+
+ 
+
+ 
+
+ 
+
+2) Why are companies moving to the cloud? 
+
+ 
+
+1. Cost reduction 
+
+On-premises: A company needs to purchase physical servers, RAM, storage, networking equipment and other infrastructure. 
+
+High initial investment. 
+
+Needs to purchase hardware before using it. 
+
+Must pay for electricity, cooling and data-center space. 
+
+Cloud: Instead of purchasing physical servers, companies rent computing resources from cloud providers like AWS, Azure or GCP. 
+
+Example: 
+
+A company needs a server to run its e-commerce application. 
+
+On-premises: Purchase a physical server for ₹5 lakh. 
+
+Cloud: Launch an EC2 instance on AWS and pay based on usage. 
+
+Benefit: Reduced upfront investment and pay-as-you-go pricing. 
+
+ 
+
+2. Reduced maintenance 
+
+On-premises: The company is responsible for maintaining its infrastructure. 
+
+Hardware failures. 
+
+Server repairs and replacements. 
+
+Power and cooling. 
+
+Physical security. 
+
+Hardware upgrades. 
+
+Cloud: The cloud provider manages the physical infrastructure. 
+
+For example, AWS manages: 
+
+Physical servers. 
+
+Data-center facilities. 
+
+Power and cooling. 
+
+Physical hardware replacement. 
+
+Benefit: The company's IT team can focus more on applications rather than maintaining physical infrastructure. 
+
+Note: The company still manages its operating systems, applications, configurations and security responsibilities depending on the cloud service. 
+
+ 
+
+3. Scalability 
+
+Scalability means increasing or decreasing computing resources based on application demand. 
+
+On-premises example: 
+
+Suppose an e-commerce application normally receives 1,000 users per day. 
+
+During a festival sale, traffic increases to 100,000 users. 
+
+The company may need to purchase additional physical servers, install them and configure them. 
+
+This takes time. 
+
+Cloud example: 
+
+Using AWS, the company can automatically increase the number of EC2 instances when traffic increases and decrease them when traffic drops. 
+
+Benefit: Handle increasing or decreasing traffic without purchasing physical hardware. 
+
+ 
+
+4. Faster deployment 
+
+Deployment means making an application or infrastructure available for use. 
+
+On-premises: 
+
+Purchase physical servers. 
+
+Wait for hardware delivery. 
+
+Install servers in the data center. 
+
+Configure networking. 
+
+Install the operating system. 
+
+Deploy the application. 
+
+This can take days or weeks. 
+
+Cloud: 
+
+Log in to AWS. 
+
+Launch an EC2 instance. 
+
+Configure the required environment. 
+
+Deploy the application. 
+
+ 
+
+ 
+
+5. High Availability (Availability) 
+
+Availability means ensuring that an application or service remains accessible and operational with minimal downtime. 
+
+In simple words, users should be able to access the application whenever they need it. 
+
+On-premises: 
+
+Imagine a company runs its e-commerce application on a single physical server. 
+
+The server runs the application. 
+
+Suddenly, the server hardware fails. 
+
+The application stops working. 
+
+Customers cannot access the website until the server is repaired or replaced. 
+
+This causes downtime and business loss. 
+
+Cloud: 
+
+Cloud providers like AWS provide multiple Availability Zones (AZs) within a region. 
+
+A company can deploy its application across multiple Availability Zones. 
+
+Application runs on servers in Availability Zone 1. 
+
+Another copy runs on servers in Availability Zone 2. 
+
+If one Availability Zone experiences a failure, traffic can be directed to healthy servers in the other zone. 
+
+Users can continue accessing the application. 
+
+Benefits: 
+
+Reduced downtime. 
+
+Improved reliability. 
+
+Better business continuity. 
+
+Increased customer satisfaction. 
+
+ 
+
+ 
+
+3) What is a computer ? 
+
+ 
+
+Computer: A device that has a CPU, RAM, Storage and an operating system and can be assigned an IP address to it. 
+
+ 
+
+Example: Desktop, Laptop, Physical server etc. 
+
+ 
+
+ 
+
+4) What is an Operating system? 
+
+ 
+
+Operating system: A system software that manages computer's hardware ,software and provides an environment for applications to run an application. 
+
+ 
+
+Examples: UNIX, HP-UX, Ubuntu, Debian etc. 
+
+ 
+
+How OS works internally - Example: Opening Google Chrome 
+
+ 
+
+User: Clicks the Chrome icon. 
+
+OS: Locates Chrome's application files on HDD/SSD. 
+
+OS: Loads the required program instructions and data into RAM. 
+
+CPU: Fetches and executes the instructions. 
+
+OS: Manages CPU time, RAM, storage and hardware access. 
+
+Result: Chrome opens on your screen. 
+
+ 
+
+OS= kernel + shell + device drivers + system libraries. 
+
+ 
+
+Functionalities of an Operating System: 
+
+Process Management: Manages processes by allocating CPU time and controlling their execution. 
+
+Memory Management: Manages memory by allocating and deallocating RAM for processes. 
+
+File Management: Manages files by creating, reading, updating and deleting files stored on HDD/SSD. 
+
+Hardware Access: Communicates with hardware devices through device drivers and manages their access. 
+
+ 
+
+5) LINUX and Linux Distros and some history? 
+
+ 
+
+History and industry shift from UNIX to Linux 
+
+ 
+
+ UNIX (1969): Originally developed at AT&T Bell Labs. 
+
+Different UNIX implementations: Vendors such as IBM, HP and Sun developed their own UNIX operating systems (AIX, HP-UX and Solaris) by implementing UNIX standards and adapting the systems for their platforms. 
+
+Vendor dependency: Customers often purchased a vendor's UNIX OS along with hardware designed and supported for that OS. 
+
+Migration challenges: When customers wanted to switch hardware vendors, they could face OS migration, application compatibility issues and additional costs. 
+
+Linux (1991): Linus Torvalds developed a UNIX-like kernel and released it as open-source software. 
+
+Linux distributions: Organizations and communities used the Linux kernel and combined it with other software components to create complete operating systems called Linux distributions. 
+
+Examples: Debian, Ubuntu, Red Hat Enterprise Linux (RHEL). 
+
+ 
+
+6) Firewall 
+
+Firewall(Security group) : A security system that controls and monitors incoming(ingress) and outgoing(egress) traffic based on specified security rules. 
+
+Example: If I specify the security rules not to allow a specific IP address, the firewall will block it. 
+
+ 
+
+7) Client-Server Architecture: 
+
+Client-server architecture is a model where a client sends requests to a server, and the server processes those requests and sends responses. 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+8) SSH keys 
+
+ 
+
+SSH (Secure Shell) is a network protocol used to securely connect to and communicate with a remote server over a network. 
+
+It provides: 
+
+Connection establishment – Establishes a connection between your computer and the remote server. 
+
+Authentication – Verifies your identity using a password or SSH key. 
+
+Encryption – Encrypts communication between your computer and the server. 
+
+ 
+
+SSH Keys: A pair of cryptographic keys (Public Key and Private Key) used to securely authenticate a user when connecting to a remote server through SSH. 
+
+ 
+
+Two types of SSH keys 
+
+Public Key: Stored on the server. 
+
+Private Key: Kept securely on your computer. 
+
+ 
+
+ 
+
+Git Bash is an application for Windows that provides a Bash command-line environment, allowing you to execute Linux-like commands and Git commands. 
+
+ 
+
+ 
