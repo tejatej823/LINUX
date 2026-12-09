@@ -1,0 +1,40 @@
+TOPICS: 
+
+ 
+
+1) Launching EC2 instance 
+
+2) Linux Commands 
+
+ 
+
+ 
+
+ 
+
+1) Launching EC2 instance: 
+
+ 
+
+Selections: 
+
+ 
+
+-> Name – Name of the instance - (Any name) 
+
+-> OS – Select available OS - (Available OS) 
+
+-> Instance type (Specifies CPU and RAM)- Select instance type , Example: t3 micro 
+
+-> Key pair login – Select imported key pair / create  
+
+-> Network settings – Select existing security group/create 
+
+-> Storage – Select storage, Example: 8 GB 
+
+ 
+
+Then launch instance 
+
+
+2) Linux commands:
