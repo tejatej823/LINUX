@@ -36,5 +36,318 @@ Selections:
 
 Then launch instance 
 
+ 
 
-2) Linux commands:
+ 
+
+2) Linux Commands 
+
+ 
+
+ 
+
+1. Absolute path 
+
+An absolute path specifies the complete location of a file or directory, starting from the root directory /. 
+
+Example : to view gile.txt with absolute path - cat  /home/teja/documents/file.txt 
+
+ 
+
+2. Relative path 
+
+A relative path specifies the location of a file or directory relative to your current working directory. 
+
+Example :   
+
+If current working directory is : /home/teja/documents , to view file.txt -  cat  file.txt 
+
+If current working directory is : /home/teja , to view file.txt - cat  /documents/file.txt 
+
+ 
+
+Linux – ls Commands and File Permissions 
+
+ 
+
+Basic ls Commands 
+
+ 
+
+ls       -List files and directories  
+
+ls -l    -List files and directories in long format  
+
+ls -la  -List all files, including hidden files, in long format  
+
+ls -lr   -List files in reverse alphabetical order  
+
+ls -ltr  -List files in long format, sorted by modification time (oldest first)  
+
+ 
+
+Understanding ls -l Output 
+
+Example: 
+
+-rw-r--r--.      1   ec2-user ec2-user 0     Sep 23 02:08 devops.txt 
+
+<permissions> <links> <owner> <group> <size> <date/time> <filename> 
+
+ 
+
+ 
+
+Field 
+
+Meaning 
+
+-rw-r--r--. 
+
+File type and permissions 
+
+1 
+
+Number of hard links 
+
+ec2-user 
+
+File owner 
+
+ec2-user 
+
+Group associated with the file 
+
+0 
+
+File size in bytes 
+
+Sep 23 02:08 
+
+Last modification date/time 
+
+devops.txt 
+
+File name 
+
+ 
+
+ 
+
+-l: Long listing format; displays detailed file information. 
+
+-a: Includes hidden files (filenames beginning with .). 
+
+-r: Reverses the sorting order. 
+
+-t: Sorts by modification time. 
+
+-h: Displays file sizes in human-readable units. 
+
+Hard link count: Number of directory entries pointing to the same inode. 
+
+Hidden files: Files whose names start with a dot (.). 
+
+ 
+
+ 
+
+Cat commands 
+
+ 
+
+Command 
+
+Description 
+
+cat file.txt 
+
+Display file contents 
+
+cat > file.txt 
+
+Create a file or overwrite existing content 
+
+cat >> file.txt 
+
+Append content to a file 
+
+cat file1.txt file2.txt 
+
+Display multiple files 
+
+cat file1.txt > file2.txt 
+
+Copy content from one file to another 
+
+ 
+
+ 
+
+Cp commands 
+
+ 
+
+Command 
+
+Description 
+
+cp file1.txt file2.txt 
+
+Copy file1 into a new file named file2 
+
+cp file1.txt backup/ 
+
+Copy file into backup directory 
+
+cp file1.txt file2.txt backup/ 
+
+Copy multiple files into backup 
+
+cp -r folder1 backup/ 
+
+Copy directory and its contents 
+
+cp -v file1.txt backup/ 
+
+Copy and display operation details 
+
+cp -i file1.txt backup/ 
+
+Ask before overwriting an existing file 
+
+cp -f file1.txt backup/ 
+
+Force copying without prompting 
+
+cp -n file1.txt backup/ 
+
+Do not overwrite an existing file , don’t  move file into folder if same file exists inside the folder already 
+
+ 
+
+ 
+
+Mv commands 
+
+ 
+
+Command 
+
+Description 
+
+mv file1.txt file2.txt 
+
+Rename file1 to file2 
+
+mv file1.txt backup/ 
+
+Move file into backup directory 
+
+mv file1.txt file2.txt backup/ 
+
+Move multiple files into backup 
+
+mv folder1 backup/ 
+
+Move directory into backup 
+
+mv -v file1.txt backup/ 
+
+Move and display operation details 
+
+mv -i file1.txt backup/ 
+
+Ask before overwriting an existing file 
+
+mv -f file1.txt backup/ 
+
+Force move without prompting 
+
+mv -n file1.txt backup/ 
+
+Do not overwrite an existing file 
+
+ 
+
+ 
+
+Wget and curl  
+
+ 
+
+1. wget – Download files from the internet 
+
+ 
+
+Command 
+
+Description 
+
+wget https://www.w3.org/TR/PNG/iso_8859-1.txt 
+
+Download a text file 
+
+wget -O sample.txt https://www.w3.org/TR/PNG/iso_8859-1.txt 
+
+Download with a custom filename 
+
+wget https://github.com/git/git/archive/refs/heads/master.zip 
+
+Download a ZIP file from GitHub 
+
+ 
+
+2. curl – Communicate with servers 
+
+Command 
+
+Description 
+
+curl https://www.google.com 
+
+Fetch and display Google's response 
+
+curl -I https://www.google.com 
+
+Check HTTP response headers and status 
+
+curl https://jsonplaceholder.typicode.com/posts/1 
+
+Fetch sample JSON data from a public API 
+
+ 
+
+3. Main difference 
+
+wget 
+
+curl 
+
+Mainly used to download files 
+
+Mainly used to communicate with servers and APIs 
+
+Saves downloaded content to a file by default 
+
+Displays response in the terminal by default 
+
+Supports recursive downloads 
+
+Supports different HTTP methods like GET and POST 
+
+ 
+
+DevOps usage 
+
+Wget  → Download packages, scripts and application files. 
+
+curl    → Test APIs, check Nginx responses and troubleshoot HTTP connectivity. 
+
+ 
+
+ 
+
+ 
+
+ 
