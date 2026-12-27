@@ -1,1 +1,260 @@
 
+TOPICS: 
+
+ 
+
+1) Vim editor 
+
+2) User management 
+
+3) Permissions 
+
+4) Ownership 
+
+ 
+
+ 
+
+1) Vim editor 
+
+ 
+
+Vim (Vi Improved) is a command-line text editor in Linux used to create, edit, modify, and save files directly from the terminal. 
+
+Vim works using different modes. 
+
+Mode 
+
+Purpose 
+
+Normal Mode(esc mode) 
+
+Navigate and execute commands 
+
+Insert Mode 
+
+Type and edit text 
+
+Command Mode(colon mode) 
+
+Save, quit, search, etc. 
+
+ 
+
+ 
+
+1) Colon mode/Command line mode/Command mode  commands: 
+
+ 
+
+1. Save and Exit 
+
+ 
+
+Command 
+
+Description 
+
+:w 
+
+Save file 
+
+:q 
+
+Quit 
+
+:wq 
+
+Save and quit 
+
+:q! 
+
+Force quit without saving 
+
+ 
+
+2. Line Number Commands 
+
+ 
+
+Command 
+
+Description 
+
+:set nu 
+
+Enable line numbers 
+
+:set nonu 
+
+Disable line numbers 
+
+:10 
+
+Move cursor to line 10 
+
+ 
+
+3. Search Commands 
+
+ 
+
+Command 
+
+Description 
+
+/word 
+
+Search forward 
+
+?word 
+
+Search backward 
+
+n 
+
+Find next occurrence 
+
+N 
+
+Find previous occurrence 
+
+:noh 
+
+Remove search highlighting 
+
+ 
+
+4. Delete Commands 
+
+ 
+
+Command 
+
+Description 
+
+:2d 
+
+Delete line 2 
+
+:5,10d 
+
+Delete lines 5 to 10 
+
+:%d 
+
+Delete all lines (entire file content) 
+
+ 
+
+5. Replace Commands 
+
+ 
+
+Syntax: 
+
+:range s/old_word/new_word/flags 
+
+Command 
+
+Description 
+
+:3s/sbin/SBIN 
+
+Replace first occurrence in line 3 
+
+:3s/sbin/SBIN/g 
+
+Replace all occurrences in line 3 
+
+:%s/sbin/SBIN 
+
+Replace first occurrence in each line 
+
+:%s/sbin/SBIN/g 
+
+Replace all occurrences throughout the file 
+
+:%s/sbin/SBIN/gc 
+
+Ask for confirmation before each replacement 
+
+ 
+
+Understanding the symbols: 
+
+3 → Line number 3. 
+
+% → Entire file. 
+
+s → Substitute. 
+
+g → Global replacement (all occurrences in the selected range). 
+
+c → Confirm each replacement. 
+
+ 
+
+ 
+
+2) Vim – Common Normal Mode Commands 
+
+ 
+
+Command 
+
+Description 
+
+gg 
+
+Move to the top (first line) of the file 
+
+G (Shift + g) 
+
+Move to the bottom (last line) of the file 
+
+u 
+
+Undo the last change 
+
+Ctrl + r 
+
+Redo the undone change 
+
+yy 
+
+Copy (yank) the current line 
+
+p 
+
+Paste copied line below the current line 
+
+P 
+
+Paste copied line above the current line 
+
+10p 
+
+Paste the copied content 10 times 
+
+dd 
+
+Delete the current line 
+
+5dd 
+
+Delete 5 lines 
+
+x 
+
+Delete character under cursor 
+
+0 
+
+Move to beginning of line 
+
+$ 
+
+Move to end of line 
+
+Example: yy, p, 10p 
