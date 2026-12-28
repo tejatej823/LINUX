@@ -1,7 +1,6 @@
 
 TOPICS: 
 
- 
 
 1) Vim editor 
 
