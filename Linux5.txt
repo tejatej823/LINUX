@@ -1,1 +1,34 @@
 
+1) SSH setup for a user 
+
+2) SOP to delete user 
+
+3) Package management 
+
+4) Service management 
+
+5) Process management                                            
+
+6) Open ports 
+
+ 
+
+ 
+
+ 
+
+1) SSH setup for a user 
+
+ 
+
+> create .ssh folder in user's root directory /home/user_name 
+
+> create authorized_keys file  
+
+> add public key into authorized_keys file 
+
+> set 700 permissions to .ssh 
+
+> set 600 permissions to authorized_keys file 
+
+> change owner and group  of .ssh and authorized_keys file to user_name  
