@@ -1,4 +1,3 @@
-
 1) SSH setup for a user 
 
 2) SOP to delete user 
@@ -21,14 +20,126 @@
 
  
 
-> create .ssh folder in user's root directory /home/user_name 
+Assume the username is teja. 
 
-> create authorized_keys file  
+ 
 
-> add public key into authorized_keys file 
+1. Create .ssh directory mkdir -p /home/teja/.ssh  
 
-> set 700 permissions to .ssh 
+2. Create authorized_keys file touch /home/teja/.ssh/authorized_keys  
 
-> set 600 permissions to authorized_keys file 
+3. Add user's public key vi /home/teja/.ssh/authorized_keys  
 
-> change owner and group  of .ssh and authorized_keys file to user_name  
+4. Set permissions chmod 700 /home/teja/.ssh chmod 600 /home/teja/.ssh/authorized_keys  
+
+5. Set ownership chown -R teja:teja /home/teja/.ssh 
+
+ 
+
+Remember: 
+
+.ssh → 700 
+
+authorized_keys → 600 
+
+Owner and group → User 
+
+Public key → Stored inside authorized_keys 
+
+ 
+
+ 
+
+ 
+
+2) SOP to delete user 
+
+ 
+
+Step 
+
+Action 
+
+Command 
+
+1 
+
+Lock account 
+
+sudo usermod -L teja 
+
+2 
+
+Expire account 
+
+sudo usermod -e 1 teja 
+
+3 
+
+Kill user processes 
+
+sudo pkill -KILL -u teja 
+
+4 
+
+Remove SSH access 
+
+Remove user's authorized_keys 
+
+5 
+
+Take backup 
+
+sudo tar -czf /backup/teja.tar.gz /home/teja 
+
+6 
+
+Find user's files 
+
+sudo find / -xdev -user teja 
+
+7 
+
+Remove from secondary groups 
+
+sudo gpasswd -d teja groupname 
+
+8 
+
+Delete user 
+
+sudo userdel -r teja 
+
+9 
+
+Verify deletion 
+
+id teja 
+
+ 
+
+Important points 
+
+ 
+
+Lock: Prevents password-based login. 
+
+Expire: Makes the account expired. 
+
+Kill processes: Terminates running processes owned by the user. 
+
+Remove SSH access: Prevents key-based login using that user's authorized keys. 
+
+Backup: Preserves the user's data before deletion. 
+
+Find files: Identifies files owned by the user outside their home directory. 
+
+Remove from groups: Clean up secondary group memberships. 
+
+Delete: Removes the account and, with -r, its home directory and mail spool. 
+
+ 
+
+ 
+
+Package Management 
