@@ -22,9 +22,8 @@
 
 Assume the username is teja. 
 
- 
 
-1. Create .ssh directory mkdir -p /home/teja/.ssh  
+1. Create .ssh directory mkdir -p /home/teja/.ssh
 
 2. Create authorized_keys file touch /home/teja/.ssh/authorized_keys  
 
