@@ -1,1 +1,35 @@
 
+1. One-tier architecture 
+
+UI, business logic and database operations are handled within a single standalone application. 
+
+2. Two-tier architecture 
+
+The client application directly communicates with the database server. 
+
+Client application handles UI + Business Logic. 
+
+Database server handles data storage + SQL query execution. 
+
+3. Three-tier architecture 
+
+UI, business logic and database operations are separated into three different tiers. 
+
+Presentation tier → Handles UI. 
+
+Application tier → Handles business logic. 
+
+Database tier → Handles data storage + SQL query execution. 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
